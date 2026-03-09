@@ -1,0 +1,14 @@
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\bin\Debug\net10.0\Ejercicio 1 — LINQ.exe
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\bin\Debug\net10.0\Ejercicio 1 — LINQ.deps.json
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\bin\Debug\net10.0\Ejercicio 1 — LINQ.runtimeconfig.json
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\bin\Debug\net10.0\Ejercicio 1 — LINQ.dll
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\bin\Debug\net10.0\Ejercicio 1 — LINQ.pdb
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\obj\Debug\net10.0\Ejercicio 1 — LINQ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\obj\Debug\net10.0\Ejercicio 1 — LINQ.AssemblyInfoInputs.cache
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\obj\Debug\net10.0\Ejercicio 1 — LINQ.AssemblyInfo.cs
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\obj\Debug\net10.0\Ejercicio 1 — LINQ.csproj.CoreCompileInputs.cache
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\obj\Debug\net10.0\Ejercicio 1 — LINQ.dll
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\obj\Debug\net10.0\refint\Ejercicio 1 — LINQ.dll
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\obj\Debug\net10.0\Ejercicio 1 — LINQ.pdb
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\obj\Debug\net10.0\Ejercicio 1 — LINQ.genruntimeconfig.cache
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 1 — LINQ\Ejercicio 1 — LINQ\obj\Debug\net10.0\ref\Ejercicio 1 — LINQ.dll

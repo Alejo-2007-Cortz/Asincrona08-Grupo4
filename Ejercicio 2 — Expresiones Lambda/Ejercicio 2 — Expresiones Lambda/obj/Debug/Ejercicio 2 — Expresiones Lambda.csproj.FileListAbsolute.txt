@@ -1,0 +1,7 @@
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 2 — Expresiones Lambda\Ejercicio 2 — Expresiones Lambda\bin\Debug\Ejercicio 2 — Expresiones Lambda.exe.config
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 2 — Expresiones Lambda\Ejercicio 2 — Expresiones Lambda\bin\Debug\Ejercicio 2 — Expresiones Lambda.exe
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 2 — Expresiones Lambda\Ejercicio 2 — Expresiones Lambda\bin\Debug\Ejercicio 2 — Expresiones Lambda.pdb
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 2 — Expresiones Lambda\Ejercicio 2 — Expresiones Lambda\obj\Debug\Ejercicio 2 — Expresiones Lambda.csproj.AssemblyReference.cache
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 2 — Expresiones Lambda\Ejercicio 2 — Expresiones Lambda\obj\Debug\Ejercicio 2 — Expresiones Lambda.csproj.CoreCompileInputs.cache
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 2 — Expresiones Lambda\Ejercicio 2 — Expresiones Lambda\obj\Debug\Ejercicio 2 — Expresiones Lambda.exe
+C:\Users\aleja\Desktop\trabajos de C#\Aincrona08Progra1\Ejercicio 2 — Expresiones Lambda\Ejercicio 2 — Expresiones Lambda\obj\Debug\Ejercicio 2 — Expresiones Lambda.pdb

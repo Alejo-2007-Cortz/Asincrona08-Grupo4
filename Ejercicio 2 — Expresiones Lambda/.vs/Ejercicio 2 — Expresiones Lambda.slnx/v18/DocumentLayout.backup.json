@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aleja\\Desktop\\trabajos de C#\\Aincrona08Progra1\\Ejercicio 2 \u2014 Expresiones Lambda\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B47A706-57BC-4C46-BDDC-48399C9F4C61}|Ejercicio 2 \u2014 Expresiones Lambda\\Ejercicio 2 \u2014 Expresiones Lambda.csproj|c:\\users\\aleja\\desktop\\trabajos de c#\\aincrona08progra1\\ejercicio 2 \u2014 expresiones lambda\\ejercicio 2 \u2014 expresiones lambda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B47A706-57BC-4C46-BDDC-48399C9F4C61}|Ejercicio 2 \u2014 Expresiones Lambda\\Ejercicio 2 \u2014 Expresiones Lambda.csproj|solutionrelative:ejercicio 2 \u2014 expresiones lambda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aleja\\Desktop\\trabajos de C#\\Aincrona08Progra1\\Ejercicio 2 \u2014 Expresiones Lambda\\Ejercicio 2 \u2014 Expresiones Lambda\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio 2 \u2014 Expresiones Lambda\\Program.cs",
+              "ToolTip": "C:\\Users\\aleja\\Desktop\\trabajos de C#\\Aincrona08Progra1\\Ejercicio 2 \u2014 Expresiones Lambda\\Ejercicio 2 \u2014 Expresiones Lambda\\Program.cs*",
+              "RelativeToolTip": "Ejercicio 2 \u2014 Expresiones Lambda\\Program.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T20:07:18.656Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
